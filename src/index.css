@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #6c63ff;
+  --color-secondary: #101828;
+}
+
+@layer {
+  .elements-center {
+    @apply flex justify-center items-center;
+  }
+}
+
+* {
+  @apply transition-colors duration-200;
+}
